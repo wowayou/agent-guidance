@@ -18,6 +18,7 @@
 .
 ├── AGENTS.md
 ├── README.md
+├── skills/audit-proxy-clients/
 ├── .agent-hooks/
 │   ├── doc-review.mjs
 │   ├── doc-review.test.mjs
@@ -30,6 +31,10 @@
 ```
 
 ## 使用方式
+
+### 代理客户端只读复查
+
+见 [audit-proxy-clients 安装与审核更新](skills/audit-proxy-clients/README.md)。报告只保留在本地私有目录。
 
 ### Codex
 
